@@ -1423,6 +1423,14 @@ ol {
     grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
     gap: 1.5rem;
   }
+
+  .org-grid--single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.org-grid--single .org-card {
+  max-width: 680px;
 }
 
 .org-card {
